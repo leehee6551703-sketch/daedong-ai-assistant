@@ -1,0 +1,11 @@
+{
+  "name": "대동테크 FARM",
+  "description": "대동테크 모바일/PWA 축산 관리 하이브리드 앱",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
